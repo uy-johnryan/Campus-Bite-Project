@@ -1,4 +1,4 @@
-const API_BASE_URL = window.API_BASE_URL || "http://127.0.0.1:5000";
+const API_BASE_URL = window.API_BASE_URL || "http://10.147.42.29:5000";
 
 const loggedInUser = JSON.parse(
     localStorage.getItem("campusBiteUser")
@@ -179,7 +179,7 @@ async function loadOrderDetails(silent = false) {
 
         // Only show an error message during the initial load.
         // Temporary polling errors won't replace the existing order details.
-        if (!silent && lastDisplayedStatus === null) {
+        if (!silent && lastDisplayedStatus === null) {  
             statusMain.textContent = "Unable to Load Order";
             statusSub.textContent = "Please try again later.";
 

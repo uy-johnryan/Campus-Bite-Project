@@ -1,7 +1,7 @@
 const CART_KEY = "campusBiteCart";
 const SERVICE_FEE = 5;
 
-const API_BASE_URL = window.API_BASE_URL || "http://127.0.0.1:5000";
+const API_BASE_URL = window.API_BASE_URL || "http://10.147.42.29:5000";
 const loggedInUser = JSON.parse(
     localStorage.getItem("campusBiteUser")
 );

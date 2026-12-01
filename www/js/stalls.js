@@ -1,4 +1,4 @@
-window.API_BASE_URL = window.API_BASE_URL || "http://127.0.0.1:5000";
+window.API_BASE_URL = window.API_BASE_URL || "http://10.147.42.29:5000";
 
 async function loadStalls() {
 
